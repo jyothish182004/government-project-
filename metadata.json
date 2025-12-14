@@ -1,0 +1,5 @@
+{
+  "name": "Sentinel AI Dashboard",
+  "description": "A police dashboard for analyzing CCTV footage to detect serious incidents like accidents, robbery, weapons, and fire using Gemini AI.",
+  "requestFramePermissions": []
+}
